@@ -1,0 +1,22 @@
+# requirements.txt
+# Bu dosya eğitim + inference pipeline'ının ihtiyaç duyduğu temel Python paketlerini listeler.
+# Versiyon aralıkları geniş tutuldu; istersen sabitleyebilirsin.
+
+# ÖNEMLİ: Torch'u buraya eklemiyoruz. Önce NumPy<2 kurulsun diye bu dosyada
+# numpy<2 belirtiyoruz; Torch'u sonradan ayrı komutla kuracağız (aşağıda not var).
+numpy<2              # Torch 2.2.x ile ABI uyumu için NumPy 1.x serisi
+
+tqdm>=4.66           # eğitim sırasında progress bar
+PyPDF2>=3.0          # PDF metin çıkarma (data_preparation, run_inference)
+reportlab>=4.0       # PDF çıktısı üretme (run_inference -> to_pdf)
+
+# HF ekosistemi (custom loader ve inference için)
+transformers==4.44.2
+safetensors>=0.4.5
+
+# (OPSİYONEL) OpenAI benzeri mini API (server.py) için
+fastapi==0.115.5
+pydantic==2.9.2
+uvicorn[standard]==0.32.0
+
+# not: tokenizer kendi JSON'unu okuyor, ekstra lib gerekmiyor

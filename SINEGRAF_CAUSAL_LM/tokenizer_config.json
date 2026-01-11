@@ -1,0 +1,9 @@
+{
+  "tokenizer_class": "SinegrafTokenizerHF",
+  "do_lower_case": false,
+  "unk_token": "<unk>",
+  "eos_token": "<eos>",
+  "pad_token": "<pad>",
+  "bos_token": "<bos>",
+  "added_tokens": []
+}

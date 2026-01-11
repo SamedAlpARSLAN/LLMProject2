@@ -1,0 +1,13 @@
+numpy<2
+
+
+tqdm>=4.66
+PyPDF2>=3.0
+reportlab>=4.0
+
+
+fastapi==0.115.5
+pydantic==2.9.2
+uvicorn[standard]==0.32.0
+transformers==4.44.2
+safetensors>=0.4.5

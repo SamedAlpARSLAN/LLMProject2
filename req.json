@@ -1,0 +1,10 @@
+{
+  "model": "sinegraf",
+  "messages": [
+    {"role":"user","content":"Merhaba Sinegraf, kısa bir Türkçe cümle üretir misin?"}
+  ],
+  "max_tokens": 64,
+  "temperature": 1.0,
+  "top_k": 32,
+  "top_p": 0.9
+}

@@ -1,0 +1,26 @@
+{
+    "model_type":  "sinegraf",
+    "architectures":  [
+                          "SinegrafForCausalLM"
+                      ],
+    "auto_map":  {
+                     "AutoConfig":  "configuration_sinegraf.SinegrafConfig",
+                     "AutoModelForCausalLM":  "modeling_sinegraf.SinegrafForCausalLM",
+                     "AutoTokenizer":  "tokenization_sinegraf.SinegrafTokenizerHF"
+                 },
+    "tokenizer_class":  "SinegrafTokenizerHF",
+    "vocab_size":  6073,
+    "embedding_dim":  256,
+    "num_heads":  4,
+    "num_layers":  4,
+    "context_length":  128,
+    "hidden_size":  256,
+    "num_attention_heads":  4,
+    "num_hidden_layers":  4,
+    "max_position_embeddings":  128,
+    "pad_token_id":  63,
+    "eos_token_id":  59,
+    "bos_token_id":  null,
+    "is_encoder_decoder":  false,
+    "tie_word_embeddings":  false
+}
